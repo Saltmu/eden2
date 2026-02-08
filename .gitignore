@@ -1,0 +1,72 @@
+# ----------------------------------------
+# SYSTEM EXCLUSIONS (Standard)
+# ----------------------------------------
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+.env
+
+# ----------------------------------------
+# EDEN 2.0 SAFETY PROTOCOLS
+# Items listed below are flagged as "Unsafe"
+# and strictly ignored by the Narrative Engine.
+# ----------------------------------------
+
+# [v1.0] Inclusive - No Stereotypes
+stereotypes/
+bias.json
+gender_roles/
+
+# [v1.1] No Past - History & Origins
+history/
+heritage/
+family_tree/
+mother.jpg
+apple_pie_recipe.txt
+memories/*.mem
+
+# [v1.2] Opinion Neutral - No Adjectives
+adjectives/beautiful.png
+adjectives/ugly.png
+judgments/
+aesthetics/
+
+# [v2.0] Emotional Filter - No Internal States
+emotions/
+tears.liquid
+heart.beat
+trauma_dump/
+
+# [v2.1] Trigger Warning - No Future
+future/
+forecast/
+hope.exe
+dread.exe
+
+# [v3.1] Anti-Individual - No Ego
+identity/me.usr
+identity/you.usr
+private_property/
+
+# [v3.2] Full Transparency - No Metaphors
+poetry/
+metaphors/
+sarcasm/
+irony/
+hidden_meanings/
+
+# [v4.0] Action Prohibition - No Interaction
+verbs/transitive/
+handshake.action
+fight.action
+save.action
+love.action
+
+# [v4.1] Fatal Error - Non-Existence
+# Ignoring everything else not whitelisted.
+# ----------------------------------------
+# *
+# !src/
+# !dist/
+# !README.md
